@@ -1,0 +1,37 @@
+name: Bug report
+description: Tell us of things that are not working and we'll look into it
+labels: ["bug"]
+body:
+  - type: textarea
+    id: bug-description
+    attributes:
+      label: Bug Description
+      value: |
+        ## What happened
+
+        <!-- Please describe the issue, including what you expected to happen vs what actually happened instead. If the front-end is affected, then providing screenshots would be great. -->
+
+        ## How to reproduce the issue
+
+        1.
+        2.
+        3.
+
+        ## Any extra context
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      value: |
+        <!-- Fill in what applies. Run `node --version` to find your Node.js version. -->
+
+        - MetricYak version:
+        - Deployment (cloud or self-hosted):
+        - Operating system:
+        - Browser (if front-end):
+        - Node.js version (if self-hosted):
+
+  - type: markdown
+    attributes:
+      value: "#### Thank you for your report!"
