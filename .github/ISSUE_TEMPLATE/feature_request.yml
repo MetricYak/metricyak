@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest something new for MetricYak
+labels: ["enhancement", "feature"]
+body:
+  - type: textarea
+    id: feature_request
+    attributes:
+      label: Feature request
+      value: |
+        ## Is your request related to a problem that exists?
+
+        <!-- Describe the problem -->
+
+        ## Describe the solution you'd like
+
+        ## Describe alternatives you've considered or workarounds to the problem
+
+        ## Any extra context
+
+  - type: markdown
+    attributes:
+      value: "#### Thank you for your request!"
